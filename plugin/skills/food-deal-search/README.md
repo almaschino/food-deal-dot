@@ -1,0 +1,1 @@
+This skill contains the current on-demand Food Deal Bot search, verification, scoring, and preference instructions. The private plugin is updated separately; this repository does not connect the local SQLite dashboard to ChatGPT.
