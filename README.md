@@ -9,7 +9,7 @@ The plugin searches for deals on **any food item or cuisine**, prioritizes healt
 Requires Python 3.10 or newer. From this directory:
 
 ```sh
-python dashboard.py
+python3 dashboard.py
 ```
 
 Open <http://127.0.0.1:8765>. The SQLite database is created as `food-deals.sqlite3` in the current directory. Pass an alternate database path as the first argument. The dashboard binds to your own machine only.
@@ -32,7 +32,7 @@ Ranking weights default to savings 30, source confidence 25, personal fit 20, co
 ## Tests
 
 ```sh
-python -m unittest discover -s tests -v
+python3 -m unittest discover -s tests -v
 ```
 
 The tests cover SQLite persistence, weight storage, exclusions, expiration, evidence status, and input validation. They use fictitious businesses and do not make network calls.
