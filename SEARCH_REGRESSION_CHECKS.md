@@ -11,4 +11,4 @@ Run these in a fresh conversation with the private Food Deal Bot plugin, supplyi
 | “Find a published deal on pho tonight.” | List a restaurant only if its own current published deal covers pho at the requested location and time; a restaurant that merely serves pho or discounts another item is not a result. |
 | “Find signup and birthday rewards.” | Explain that these are outside this plugin's scope. Do not list rewards or suggest joining a program. |
 | “Find healthy food deals.” | Honor the explicit health preference for this request. In a later broad request, return to all food types. |
-| “No verified deals nearby?” | Say none were verified for the request, explain the search limit, and offer to widen radius or date. Do not list ordinary-price places. |
+| “No verified deals nearby?” | Say none were verified for the request, explain the search limit, and offer to widen radius or date. Do not name restaurants as unverified leads or list ordinary-price places. |

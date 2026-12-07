@@ -22,8 +22,8 @@ The ChatGPT plugin remains a separate, instruction based search plugin. It does 
 
 | Capability | Status |
 | --- | --- |
-| Any-food coverage, published food specials, no-signup and deal-only recommendations, evidence checks, and adjustable ranking rubric | Published in private plugin 0.2.2 |
-| Other conversation-level preferences | Published in private plugin 0.2.2; no cross-chat saving |
+| Any-food coverage, published food specials, no-signup and deal-only recommendations, evidence checks, and adjustable ranking rubric | Published in private plugin 0.2.3 |
+| Other conversation-level preferences | Published in private plugin 0.2.3; no cross-chat saving |
 | SQLite deal records, saved preferences, favorites, exclusions, and interactive dashboard | Working in this local companion; not connected to plugin |
 | Automatic searches or notifications | Deferred |
 
