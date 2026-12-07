@@ -2,7 +2,7 @@
 
 An on-demand local deal journal and dashboard for the existing private Food Deal Bot ChatGPT plugin. This repository contains only generic source and tests. It has no plugin credentials or personal deal data. The plugin's current search instructions are included at `plugin/skills/food-deal-search/SKILL.md` for review.
 
-The plugin searches for deals on **any food item or cuisine**, prioritizes health-forward options in open-ended requests, and recommends a place only when an applicable money-saving offer is verified. Full-price restaurant suggestions are outside its scope.
+The plugin searches for published deals on **any food item or cuisine**, including food happy hours, daily specials, and grocery promotions. It has no default health bias. It recommends a place only for its specific applicable food deal, and excludes signup, loyalty, first-order, and alcohol-only offers. Full-price restaurant suggestions are outside its scope.
 
 ## Run
 
@@ -22,8 +22,8 @@ The ChatGPT plugin remains a separate, instruction based search plugin. It does 
 
 | Capability | Status |
 | --- | --- |
-| Any-food coverage, health-first defaults, deal-only recommendations, evidence checks, and adjustable ranking rubric | Published in private plugin 0.2.1 |
-| Other conversation-level preferences | Published in private plugin 0.2.1; no cross-chat saving |
+| Any-food coverage, published food specials, no-signup and deal-only recommendations, evidence checks, and adjustable ranking rubric | Published in private plugin 0.2.2 |
+| Other conversation-level preferences | Published in private plugin 0.2.2; no cross-chat saving |
 | SQLite deal records, saved preferences, favorites, exclusions, and interactive dashboard | Working in this local companion; not connected to plugin |
 | Automatic searches or notifications | Deferred |
 
